@@ -19,7 +19,7 @@ export function Contact({ mode = "home" }: { mode?: SectionMode }) {
     const body = encodeURIComponent(
       `${t.contact.fields.name}: ${name}\n${t.contact.fields.email}: ${email}\n${t.contact.fields.phone}: ${phone}\n${t.contact.fields.type}: ${type}\n\n${t.contact.fields.message}:\n${message}`,
     );
-    window.location.href = `https://wa.me/5491136115429?text=${body}`;
+    window.location.href = `https://wa.me/5491173133305?text=${body}`;
     setSent(true);
   };
 
@@ -41,7 +41,7 @@ export function Contact({ mode = "home" }: { mode?: SectionMode }) {
           <>
             <div className="text-center mb-10">
               <a
-                href="https://wa.me/5491136115429"
+                href="https://wa.me/5491173133305"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 px-6 md:px-16 py-5 bg-brand-black text-white uppercase text-[10px] font-bold tracking-[0.3em] hover:bg-brand-black/90 transition-colors"

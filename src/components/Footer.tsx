@@ -87,7 +87,7 @@ export function Footer() {
               </li>
               <li>
                 <a
-                  href="tel:+5491136115429"
+                  href="tel:+5491173133305"
                   className="flex items-center gap-3 hover:opacity-60 whitespace-nowrap"
                 >
                   <Phone className="w-4 h-4" />
@@ -118,7 +118,7 @@ export function Footer() {
               </li>
               <li>
                 <a
-                  href="https://wa.me/5491136115429"
+                  href="https://wa.me/5491173133305"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-3 hover:opacity-60 whitespace-nowrap w-auto self-start"

@@ -8,7 +8,7 @@ export function FloatingActions() {
   return (
     <div className="fixed right-4 md:right-6 bottom-6 z-40 flex flex-col gap-3">
       <a
-        href="https://wa.me/5491136115429?text=Hola%20Wilson%20Arquitectura%2C%20quisiera%20realizar%20una%20consulta."
+        href="https://wa.me/5491173133305?text=Hola%20Wilson%20Arquitectura%2C%20quisiera%20realizar%20una%20consulta."
         target="_blank"
         rel="noopener noreferrer"
         aria-label={t.contact.whatsappButton}

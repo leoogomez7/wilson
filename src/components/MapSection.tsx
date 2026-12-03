@@ -39,8 +39,8 @@ export function MapSection() {
                 <span className="text-[10px] uppercase tracking-[0.3em] opacity-50 block mb-1 whitespace-nowrap">
                   {t.map.whatsappLabel}
                 </span>
-                <a href="https://wa.me/5491136115429" target="_blank" rel="noopener noreferrer" className="hover:text-brand-black whitespace-nowrap">
-                  +54 9 11 3611-5429
+                <a href="https://wa.me/5491173133305" target="_blank" rel="noopener noreferrer" className="hover:text-brand-black whitespace-nowrap">
+                  +54 9 11 7313-3305
                 </a>
               </div>
             </div>
@@ -77,8 +77,8 @@ export function MapSection() {
                 <span className="text-[10px] uppercase tracking-[0.3em] opacity-50 block mb-1 whitespace-nowrap">
                   {t.map.telLabel}
                 </span>
-                <a href="tel:+5491136115429" className="hover:text-brand-black whitespace-nowrap">
-                  +54 9 11 3611-5429
+                <a href="tel:+5491173133305" className="hover:text-brand-black whitespace-nowrap">
+                  +54 9 11 7313-3305
                 </a>
               </div>
             </div>
