@@ -34,10 +34,11 @@ const translations = {
       scroll: "Seguir leyendo",
     },
     meta: {
-      title: "Wilson Arquitectura",
-      description: "Estudio de arquitectura contemporánea en Pilar, Buenos Aires. Residencial, comercial, dirección de obra e interiorismo.",
+      title: "Wilson Arquitectura | Estudio en Pilar, Buenos Aires",
+      description:
+        "Estudio de arquitectura en Pilar, Buenos Aires. Diseño de casas, proyectos, dirección de obra, construcción e interiorismo.",
       ogTitle: "Wilson Arquitectura",
-      ogDescription: "Diseñamos espacios que trascienden. Arquitectura, dirección de obra e interiorismo en Buenos Aires.",
+      ogDescription: "Diseño de casas y proyectos, dirección de obra e interiorismo en Pilar y Buenos Aires.",
       twitterCard: "summary",
     },
     errors: {
@@ -376,10 +377,10 @@ const translations = {
       scroll: "Continue reading",
     },
     meta: {
-      title: "Wilson Architecture",
-      description: "Contemporary architecture studio in Pilar, Buenos Aires. Residential, commercial, construction supervision and interior design.",
+      title: "Wilson Architecture | Architecture Studio in Pilar",
+      description: "Architecture studio in Pilar, Buenos Aires. Home design, architectural projects, construction management and interior design.",
       ogTitle: "Wilson Architecture",
-      ogDescription: "We design spaces that transcend. Architecture, construction supervision and interior design in Buenos Aires.",
+      ogDescription: "Home design, architectural projects, construction management and interior design in Pilar and Buenos Aires.",
       twitterCard: "summary",
     },
     errors: {
@@ -720,10 +721,12 @@ const translations = {
       scroll: "Continuar lendo",
     },
     meta: {
-      title: "Wilson Arquitetura",
-      description: "Estúdio de arquitetura contemporânea em Pilar, Buenos Aires. Residencial, comercial, direção de obra e design de interiores.",
+      title: "Wilson Arquitetura | Estúdio em Pilar",
+      description:
+        "Estúdio de arquitetura em Pilar, Buenos Aires. Projetos residenciais, design de casas, gerenciamento de obras e interiores.",
       ogTitle: "Wilson Arquitetura",
-      ogDescription: "Projetamos espaços que transcendem. Arquitetura, direção de obra e design de interiores em Buenos Aires.",
+      ogDescription:
+        "Projetos residenciais, design de casas, gerenciamento de obras e interiores em Pilar e Buenos Aires.",
       twitterCard: "summary",
     },
     errors: {

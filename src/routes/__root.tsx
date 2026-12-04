@@ -98,12 +98,19 @@ function RootShellContent({ children }: { children: ReactNode }) {
       <head>
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta
+          name="google-site-verification"
+          content="T2IFNsSSGhSAF5JqtR-bhBUrI8t7y2jWNVRedEmgG7w"
+        />
         <title>{t.meta.title}</title>
         <meta name="description" content={t.meta.description} />
+        <meta name="robots" content="index, follow, max-image-preview:large" />
         <meta name="author" content="Wilson" />
+        <link rel="canonical" href="https://wilsonarquitectura.com.ar/" />
         <meta property="og:title" content={t.meta.ogTitle} />
         <meta property="og:description" content={t.meta.ogDescription} />
         <meta property="og:type" content="website" />
+        <meta property="og:url" content="https://wilsonarquitectura.com.ar/" />
         <meta name="twitter:card" content={t.meta.twitterCard} />
         <link rel="stylesheet" href={appCss} />
         <link rel="icon" href={logoPestana} />
