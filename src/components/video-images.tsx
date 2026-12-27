@@ -4,7 +4,6 @@ type VideoImagesProps = {
   className?: string;
   imageClassName?: string;
   autoPlay?: boolean;
-  pauseOnSmallScreens?: boolean;
   intervalMs?: number;
   images: Array<{ src: string; srcSet?: string }>;
 };
@@ -13,43 +12,69 @@ export function VideoImages({
   className = "mb-1 overflow-hidden border border-border w-full",
   imageClassName = "w-full h-auto object-cover",
   autoPlay = true,
-  pauseOnSmallScreens = false,
   intervalMs = 1700,
   images,
 }: VideoImagesProps) {
   const [activeIndex, setActiveIndex] = useState(0);
 
   useEffect(() => {
-    if (!autoPlay) {
+    if (!autoPlay || images.length < 2) {
       return;
     }
 
-    const mediaQuery = window.matchMedia("(max-width: 767px)");
-    let interval: number | undefined;
+    let currentIndex = 0;
+    let timeout: number | undefined;
+    let preloadImage: HTMLImageElement | undefined;
+    let cancelled = false;
 
-    const syncPlayback = () => {
-      if (interval !== undefined) {
-        window.clearInterval(interval);
-        interval = undefined;
-      }
+    const scheduleNextImage = () => {
+      timeout = window.setTimeout(() => {
+        const nextIndex = (currentIndex + 1) % images.length;
+        const nextImage = images[nextIndex];
+        preloadImage = new Image();
+        preloadImage.decoding = "async";
+        if (nextImage.srcSet) {
+          preloadImage.srcset = nextImage.srcSet;
+          preloadImage.sizes = "100vw";
+        }
+        preloadImage.src = nextImage.src;
 
-      if (!pauseOnSmallScreens || !mediaQuery.matches) {
-        interval = window.setInterval(() => {
-          setActiveIndex((current) => (current + 1) % images.length);
-        }, intervalMs);
-      }
+        void preloadImage.decode().then(
+          () => {
+            if (cancelled) {
+              return;
+            }
+
+            currentIndex = nextIndex;
+            setActiveIndex(nextIndex);
+            scheduleNextImage();
+          },
+          (error: unknown) => {
+            if (cancelled) {
+              return;
+            }
+
+            console.error(`Failed to load video frame: ${nextImage.src}`, error);
+            currentIndex = nextIndex;
+            scheduleNextImage();
+          }
+        );
+      }, intervalMs);
     };
 
-    syncPlayback();
-    mediaQuery.addEventListener("change", syncPlayback);
+    scheduleNextImage();
 
     return () => {
-      if (interval !== undefined) {
-        window.clearInterval(interval);
+      cancelled = true;
+      if (timeout !== undefined) {
+        window.clearTimeout(timeout);
       }
-      mediaQuery.removeEventListener("change", syncPlayback);
+      if (preloadImage) {
+        preloadImage.onload = null;
+        preloadImage.onerror = null;
+      }
     };
-  }, [autoPlay, images.length, intervalMs, pauseOnSmallScreens]);
+  }, [autoPlay, images, intervalMs]);
 
   if (images.length === 0) {
     return null;

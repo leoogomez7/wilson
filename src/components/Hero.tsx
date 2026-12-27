@@ -122,7 +122,6 @@ export function Hero() {
         <VideoImages
           className="absolute inset-0 h-full w-full overflow-hidden"
           imageClassName="h-full w-full object-cover opacity-60 animate-slow-zoom"
-          pauseOnSmallScreens
           intervalMs={1700}
           images={[
             ...sortProjectsByRequestedOrder(
