@@ -1,6 +1,5 @@
 import { useTranslation } from "@/lib/i18n";
 import { SectionMode } from "@/components/SectionMode";
-import { VideoImages } from "@/components/video-images";
 
 export function History({ mode = "home" }: { mode?: SectionMode }) {
   const { t } = useTranslation();

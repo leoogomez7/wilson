@@ -2,7 +2,7 @@ import { useTranslation } from "@/lib/i18n";
 import { SectionMode } from "@/components/SectionMode";
 import { Leaf, Wind, Thermometer, Box, Zap, Cpu, TreeDeciduous, Sun } from "lucide-react";
 import s1 from "@/assets/Sustentabilidad/s1.jpg";
-import s2 from "@/assets/Sustentabilidad/s2.png";
+import s2 from "@/assets/optimized/Sustentabilidad/s2.png.webp";
 import s3 from "@/assets/Sustentabilidad/s3.jpg";
 
 export function Sustainability({ mode = "home" }: { mode?: SectionMode }) {
@@ -57,19 +57,19 @@ export function Sustainability({ mode = "home" }: { mode?: SectionMode }) {
             </div>
             <div className="space-y-10">
               <div className="overflow-hidden bg-brand-light">
-                <img src={s1} alt={t.sustainability.imageAlt1} className="w-full h-auto object-cover" />
+                <img src={s1} alt={t.sustainability.imageAlt1} loading="lazy" decoding="async" className="w-full h-auto object-cover" />
               </div>
               <p className="text-base leading-relaxed text-brand-gray w-full max-w-none">
                 {sustainability.body1}
               </p>
               <div className="overflow-hidden bg-brand-light">
-                <img src={s2} alt={t.sustainability.imageAlt2} className="w-full h-auto object-cover" />
+                <img src={s2} alt={t.sustainability.imageAlt2} loading="lazy" decoding="async" className="w-full h-auto object-cover" />
               </div>
               <p className="text-base leading-relaxed text-brand-gray w-full max-w-none">
                 {sustainability.body2}
               </p>
               <div className="overflow-hidden bg-brand-light">
-                <img src={s3} alt={t.sustainability.imageAlt3} className="w-full h-auto object-cover" />
+                <img src={s3} alt={t.sustainability.imageAlt3} loading="lazy" decoding="async" className="w-full h-auto object-cover" />
               </div>
             </div>
             <div className="mt-16">
@@ -102,7 +102,7 @@ export function Sustainability({ mode = "home" }: { mode?: SectionMode }) {
         ) : (
           <div className="grid gap-8 md:grid-cols-2 md:items-center">
             <div className="overflow-hidden bg-brand-light">
-              <img src={s2} alt={t.sustainability.imageAlt2} className="w-full h-full object-cover" />
+              <img src={s2} alt={t.sustainability.imageAlt2} loading="lazy" decoding="async" className="w-full h-full object-cover" />
             </div>
             <div className="flex flex-col justify-center">
               <span className="text-[15px] uppercase tracking-[0.4em] text-brand-gray/60 block mb-2">

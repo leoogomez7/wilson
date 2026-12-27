@@ -11,7 +11,7 @@ import delLimoneroDormitorio from "@/assets/Casas/Del Limonero/CasaDelLimonero-I
 import delLimoneroLiving from "@/assets/Casas/Del Limonero/CasaDelLimonero-Interior_Living.png";
 import delLimoneroOficina from "@/assets/Casas/Del Limonero/CasaDelLimonero-Interior_Oficina.png";
 import casaCoffeeExteriorAmanecer from "@/assets/Casas/Coffee/CasaCoffee-Exterior_Amanecer de primavera.png";
-import casaCoffeeExteriorAnochecer from "@/assets/Casas/Coffee/CasaCoffee-Exterior_Anochecer de verano..png";
+import casaCoffeeExteriorAnochecer from "@/assets/optimized/Casas/Coffee/CasaCoffee-Exterior_Anochecer de verano..png.webp";
 import casaCoffeeExteriorAtardecer from "@/assets/Casas/Coffee/CasaCoffee-Exterior_Atardecer de otoño..png";
 import casaCoffeeContrafachadaAmanecer from "@/assets/Casas/Coffee/CasaCoffee_Contrafachada_Amanecer de Primavera.png";
 import casaCoffeeContrafachadaAnochecer from "@/assets/Casas/Coffee/CasaCoffee-Contrafachada_Anochecer de verano.png";
@@ -19,7 +19,7 @@ import casaCoffeeContrafachadaAtardecer from "@/assets/Casas/Coffee/CasaCoffee-C
 import casaCoffeeInteriorLiving from "@/assets/Casas/Coffee/CasaCoffee-Interior_Living..png";
 import casaCoffeeInteriorSuite from "@/assets/Casas/Coffee/CasaCoffee-Interior_Suite..png";
 import casaScottExteriorAmanecer from "@/assets/Casas/Scott/CasaScott-Exterior_Amanecer de primavera.png";
-import casaScottExteriorAnochecer from "@/assets/Casas/Scott/CasaScott-Exterior_Anochecer de verano.png";
+import casaScottExteriorAnochecer from "@/assets/optimized/Casas/Scott/CasaScott-Exterior_Anochecer de verano.png.webp";
 import casaScottExteriorAtardecer from "@/assets/Casas/Scott/CasaScott-Exterior_Atardecer de otoño.png";
 import casaScottContrafachadaAmanecer from "@/assets/Casas/Scott/CasaScott-Contrafachada_Amanecer de Primavera.png";
 import casaScottContrafachadaAnochecer from "@/assets/Casas/Scott/CasaScott-Contrafachada_Anochecer de Verano.png";
@@ -148,7 +148,7 @@ import casaBonziTerraza02Despues from "@/assets/Casas/Bonzi/CasaBonzi_Terraza02_
 import casaBonziTerraza03Antes from "@/assets/Casas/Bonzi/CasaBonzi_Terraza03_Antes.png";
 import casaBonziTerraza03Despues from "@/assets/Casas/Bonzi/CasaBonzi_Terraza03_Despues.png";
 import proyectoJorvalExteriorAmanecer from "@/assets/Proyectos/Jorval/Proyecto Jorval-Exterior_Amanecer de Verano.png";
-import proyectoJorvalExteriorAnochecer from "@/assets/Proyectos/Jorval/Proyecto Jorval-Exterior_Anochecer de Verano.png";
+import proyectoJorvalExteriorAnochecer from "@/assets/optimized/Proyectos/Jorval/Proyecto Jorval-Exterior_Anochecer de Verano.png.webp";
 import proyectoJorvalExteriorAtardecer from "@/assets/Proyectos/Jorval/Proyecto Jorval-Exterior_Atardecer de Otoño.png";
 import proyectoJorvalExteriorContrafachada from "@/assets/Proyectos/Jorval/Proyecto Jorval-Exterior_Contrafachada.png";
 import proyectoJorvalExteriorGaleria from "@/assets/Proyectos/Jorval/Proyecto Jorval-Exterior_Galería.png";

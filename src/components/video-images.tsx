@@ -5,31 +5,15 @@ type VideoImagesProps = {
   imageClassName?: string;
   autoPlay?: boolean;
   intervalMs?: number;
-  images?: string[];
+  images: string[];
 };
-
-const casaImages = Object.values(
-  import.meta.glob("../assets/Casas/**/*.{png,jpg,jpeg}", {
-    eager: true,
-    import: "default",
-  }) as Record<string, string>
-);
-
-const proyectoImages = Object.values(
-  import.meta.glob("../assets/Proyectos/**/*.{png,jpg,jpeg}", {
-    eager: true,
-    import: "default",
-  }) as Record<string, string>
-);
-
-const defaultImages = [...casaImages, ...proyectoImages];
 
 export function VideoImages({
   className = "mb-1 overflow-hidden border border-border w-full",
   imageClassName = "w-full h-auto object-cover",
   autoPlay = true,
   intervalMs = 1700,
-  images = defaultImages,
+  images,
 }: VideoImagesProps) {
   const [activeIndex, setActiveIndex] = useState(0);
 
@@ -55,6 +39,9 @@ export function VideoImages({
         src={images[activeIndex]}
         alt={`Video frame ${activeIndex + 1}`}
         className={imageClassName}
+        loading="eager"
+        fetchPriority="high"
+        decoding="async"
       />
     </div>
   );

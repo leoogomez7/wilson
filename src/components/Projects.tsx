@@ -15,7 +15,7 @@ import delLimoneroDormitorio from "@/assets/Casas/Del Limonero/CasaDelLimonero-I
 import delLimoneroLiving from "@/assets/Casas/Del Limonero/CasaDelLimonero-Interior_Living.png";
 import delLimoneroOficina from "@/assets/Casas/Del Limonero/CasaDelLimonero-Interior_Oficina.png";
 import casaCoffeeExteriorAmanecer from "@/assets/Casas/Coffee/CasaCoffee-Exterior_Amanecer de primavera.png";
-import casaCoffeeExteriorAnochecer from "@/assets/Casas/Coffee/CasaCoffee-Exterior_Anochecer de verano..png";
+import casaCoffeeExteriorAnochecer from "@/assets/optimized/Casas/Coffee/CasaCoffee-Exterior_Anochecer de verano..png.webp";
 import casaCoffeeExteriorAtardecer from "@/assets/Casas/Coffee/CasaCoffee-Exterior_Atardecer de otoño..png";
 import casaCoffeeContrafachadaAmanecer from "@/assets/Casas/Coffee/CasaCoffee_Contrafachada_Amanecer de Primavera.png";
 import casaCoffeeContrafachadaAnochecer from "@/assets/Casas/Coffee/CasaCoffee-Contrafachada_Anochecer de verano.png";
@@ -50,7 +50,7 @@ import casaNavarroInteriorLiving02 from "@/assets/Casas/Navarro/CasaNavarro-Inte
 import casaNavarroInteriorCocina from "@/assets/Casas/Navarro/CasaNavarro-InteriorCocina.png";
 import casaNavarroInteriorLiving from "@/assets/Casas/Navarro/CasaNavarro-InteriorLiving.png";
 import casaScottExteriorAmanecer from "@/assets/Casas/Scott/CasaScott-Exterior_Amanecer de primavera.png";
-import casaScottExteriorAnochecer from "@/assets/Casas/Scott/CasaScott-Exterior_Anochecer de verano.png";
+import casaScottExteriorAnochecer from "@/assets/optimized/Casas/Scott/CasaScott-Exterior_Anochecer de verano.png.webp";
 import casaScottExteriorAtardecer from "@/assets/Casas/Scott/CasaScott-Exterior_Atardecer de otoño.png";
 import casaScottContrafachadaAmanecer from "@/assets/Casas/Scott/CasaScott-Contrafachada_Amanecer de Primavera.png";
 import casaScottContrafachadaAnochecer from "@/assets/Casas/Scott/CasaScott-Contrafachada_Anochecer de Verano.png";
@@ -105,7 +105,7 @@ import zInteriorLiving from "@/assets/Proyectos/Z/Interior_Living.png";
 import zInteriorLiving02 from "@/assets/Proyectos/Z/Interior_Living02.png";
 import zInteriorVistaPiso from "@/assets/Proyectos/Z/Interior_Vista entre piso.png";
 import cAmanecer from "@/assets/Proyectos/CyG/Frente_Amanecer de primavera.png";
-import cAnochecer from "@/assets/Proyectos/CyG/Frente_Anochecer de verano.png";
+import cAnochecer from "@/assets/optimized/Proyectos/CyG/Frente_Anochecer de verano.png.webp";
 import cAnochecerBack from "@/assets/Proyectos/CyG/CasaCyG-Contrafachada_Anochecer de verano.png";
 import cAtardecer from "@/assets/Proyectos/CyG/Frente_Atardecer de otoño.png";
 import cAtardecerFrente from "@/assets/Proyectos/CyG/FrenteLateral_Atardecer de otoño.png";
@@ -132,7 +132,7 @@ import proyectoCarlaParrillaAmanecer from "@/assets/Proyectos/Carla/ProyectoCarl
 import proyectoCarlaInterior02 from "@/assets/Proyectos/Carla/ProyectoCarla-Interior02.png";
 import proyectoCarlaParrillaAnochecer from "@/assets/Proyectos/Carla/ProyectoCarla-Parrilla_Anochecer de Verano.png";
 import proyectoJorvalExteriorAmanecer from "@/assets/Proyectos/Jorval/Proyecto Jorval-Exterior_Amanecer de Verano.png";
-import proyectoJorvalExteriorAnochecer from "@/assets/Proyectos/Jorval/Proyecto Jorval-Exterior_Anochecer de Verano.png";
+import proyectoJorvalExteriorAnochecer from "@/assets/optimized/Proyectos/Jorval/Proyecto Jorval-Exterior_Anochecer de Verano.png.webp";
 import proyectoJorvalExteriorAtardecer from "@/assets/Proyectos/Jorval/Proyecto Jorval-Exterior_Atardecer de Otoño.png";
 import proyectoJorvalExteriorContrafachada from "@/assets/Proyectos/Jorval/Proyecto Jorval-Exterior_Contrafachada.png";
 import proyectoJorvalExteriorGaleria from "@/assets/Proyectos/Jorval/Proyecto Jorval-Exterior_Galería.png";
