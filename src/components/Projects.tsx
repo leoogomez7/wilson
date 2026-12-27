@@ -1,5 +1,29 @@
 import { useEffect, useRef, useState } from "react";
 import { ChevronLeft, ChevronRight, X } from "lucide-react";
+import cardCarla640 from "@/assets/optimized/cards/carla-640.webp";
+import cardCarla960 from "@/assets/optimized/cards/carla-960.webp";
+import cardRosales640 from "@/assets/optimized/cards/rosales-640.webp";
+import cardRosales960 from "@/assets/optimized/cards/rosales-960.webp";
+import cardLimonero640 from "@/assets/optimized/cards/limonero-640.webp";
+import cardLimonero960 from "@/assets/optimized/cards/limonero-960.webp";
+import cardInti640 from "@/assets/optimized/cards/inti-640.webp";
+import cardInti960 from "@/assets/optimized/cards/inti-960.webp";
+import cardZ640 from "@/assets/optimized/cards/z-640.webp";
+import cardZ960 from "@/assets/optimized/cards/z-960.webp";
+import cardSalem640 from "@/assets/optimized/cards/salem-640.webp";
+import cardSalem960 from "@/assets/optimized/cards/salem-960.webp";
+import cardNavarro640 from "@/assets/optimized/cards/navarro-640.webp";
+import cardNavarro960 from "@/assets/optimized/cards/navarro-960.webp";
+import cardPupy640 from "@/assets/optimized/cards/pupy-640.webp";
+import cardPupy960 from "@/assets/optimized/cards/pupy-960.webp";
+import cardScott640 from "@/assets/optimized/cards/scott-640.webp";
+import cardScott960 from "@/assets/optimized/cards/scott-960.webp";
+import cardCoffee640 from "@/assets/optimized/cards/coffee-640.webp";
+import cardCoffee960 from "@/assets/optimized/cards/coffee-960.webp";
+import cardCyG640 from "@/assets/optimized/cards/cyg-640.webp";
+import cardCyG960 from "@/assets/optimized/cards/cyg-960.webp";
+import cardJorval640 from "@/assets/optimized/cards/jorval-640.webp";
+import cardJorval960 from "@/assets/optimized/cards/jorval-960.webp";
 import p1 from "@/assets/project-1.jpg";
 import p4 from "@/assets/project-4.jpg";
 import delLimoneroAtardecer from "@/assets/Casas/Del Limonero/Exterior_Atardecer de otoño.jpeg";
@@ -276,6 +300,57 @@ import vasquezPlantaBaja from "@/assets/Planos/Vasquez/CasaVásquez-Arq_PlantaBa
 import vasquezVistaFrente from "@/assets/Planos/Vasquez/CasaVásquez_VistaFrente.png";
 import { useTranslation } from "@/lib/i18n";
 import { casaProjects } from "@/components/project-data";
+
+const projectCardImages: Record<string, { src: string; srcSet: string }> = {
+  [proyectoCarlaExteriorAnochecer]: {
+    src: cardCarla640,
+    srcSet: `${cardCarla640} 640w, ${cardCarla960} 960w`,
+  },
+  [casaRosalesAnochecer]: {
+    src: cardRosales640,
+    srcSet: `${cardRosales640} 640w, ${cardRosales960} 960w`,
+  },
+  [delLimoneroAnochecer]: {
+    src: cardLimonero640,
+    srcSet: `${cardLimonero640} 640w, ${cardLimonero960} 960w`,
+  },
+  [casaIntiExteriorAnochecer]: {
+    src: cardInti640,
+    srcSet: `${cardInti640} 640w, ${cardInti960} 960w`,
+  },
+  [zAnochecerFrente]: {
+    src: cardZ640,
+    srcSet: `${cardZ640} 640w, ${cardZ960} 960w`,
+  },
+  [salemFrenteAnochecer]: {
+    src: cardSalem640,
+    srcSet: `${cardSalem640} 640w, ${cardSalem960} 960w`,
+  },
+  [casaNavarroExteriorAnochecer]: {
+    src: cardNavarro640,
+    srcSet: `${cardNavarro640} 640w, ${cardNavarro960} 960w`,
+  },
+  [casaPupyFrontalAnochecer]: {
+    src: cardPupy640,
+    srcSet: `${cardPupy640} 640w, ${cardPupy960} 960w`,
+  },
+  [casaScottExteriorAnochecer]: {
+    src: cardScott640,
+    srcSet: `${cardScott640} 640w, ${cardScott960} 960w`,
+  },
+  [casaCoffeeExteriorAnochecer]: {
+    src: cardCoffee640,
+    srcSet: `${cardCoffee640} 640w, ${cardCoffee960} 960w`,
+  },
+  [cAnochecer]: {
+    src: cardCyG640,
+    srcSet: `${cardCyG640} 640w, ${cardCyG960} 960w`,
+  },
+  [proyectoJorvalExteriorAnochecer]: {
+    src: cardJorval640,
+    srcSet: `${cardJorval640} 640w, ${cardJorval960} 960w`,
+  },
+};
 
 type Category = "todos" | "viviendas" | "comercial" | "reformas";
 
@@ -1214,9 +1289,12 @@ export function Projects({ mode = "home", section }: { mode?: SectionMode; secti
                 </div>
               ) : (
                 <img
-                  src={project.image}
+                  src={projectCardImages[project.image]?.src ?? project.image}
+                  srcSet={projectCardImages[project.image]?.srcSet}
+                  sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
                   alt={project.title[language]}
                   loading="lazy"
+                  decoding="async"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1200 ease-out"
                 />
               )}

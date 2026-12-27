@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { useTranslation, type Locale } from "@/lib/i18n";
-import logo from "@/assets/Logo.png";
+import logo from "@/assets/optimized/Logo-240w.png";
 
 type NavLabelKey =
   | "home"

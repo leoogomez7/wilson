@@ -1,7 +1,9 @@
 import w from "@/assets/Estudio/Wilson.jpeg";
 import j from "@/assets/Estudio/Josue.jpeg";
 import k from "@/assets/Estudio/Keyla.jpeg";
-import grupal from "@/assets/Estudio/Grupal.jpeg";
+import grupal640 from "@/assets/optimized/team/grupal-640.webp";
+import grupal1200 from "@/assets/optimized/team/grupal-1200.webp";
+import grupal1537 from "@/assets/optimized/team/grupal-1537.webp";
 import { useEffect, useRef, useState } from "react";
 import { useTranslation } from "@/lib/i18n";
 import { SectionMode } from "@/components/SectionMode";
@@ -39,12 +41,14 @@ const memberImageSizes: Record<string, string> = {
   keyla: "w-52 h-52 md:w-64 md:h-64",
 };
 
+const estudioGallerySrcSet = `${grupal640} 640w, ${grupal1200} 1200w, ${grupal1537} 1537w`;
+
 export function Team({ mode = "home" }: { mode?: SectionMode }) {
   const { t } = useTranslation();
   const team = t.team.members;
   const [estudioSlide, setEstudioSlide] = useState(0);
   const scrollRef = useRef<HTMLDivElement | null>(null);
-  const estudioGallery = [grupal];
+  const estudioGallery = [grupal640];
 
   useEffect(() => {
     const intervalId = window.setInterval(() => {
@@ -62,9 +66,12 @@ export function Team({ mode = "home" }: { mode?: SectionMode }) {
             <div className="overflow-hidden relative w-full">
               <img
                 src={estudioGallery[estudioSlide]}
+                srcSet={estudioGallerySrcSet}
+                sizes="(min-width: 1024px) 50vw, 100vw"
                 alt={t.team.imageAlt}
                 className="block w-full h-auto object-cover"
                 loading="lazy"
+                decoding="async"
               />
             </div>
             <div className="flex flex-col justify-center md:px-0 w-full lg:pl-8">
@@ -108,9 +115,12 @@ export function Team({ mode = "home" }: { mode?: SectionMode }) {
             <div className="overflow-hidden">
               <img
                 src={estudioGallery[estudioSlide]}
+                srcSet={estudioGallerySrcSet}
+                sizes="100vw"
                 alt={t.team.imageAlt}
                 className="w-full h-auto object-cover"
                 loading="lazy"
+                decoding="async"
               />
             </div>
           </div>

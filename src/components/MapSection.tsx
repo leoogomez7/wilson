@@ -1,6 +1,6 @@
 import { Facebook, Instagram, Mail, MapPin, Phone } from "lucide-react";
 import { useTranslation } from "@/lib/i18n";
-import whatsappLogo from "@/assets/Whatsapp.jpg";
+import whatsappLogo from "@/assets/optimized/Whatsapp-64.jpg";
 
 export function MapSection() {
   const { t } = useTranslation();

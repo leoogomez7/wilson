@@ -1,7 +1,7 @@
 import { Facebook, Instagram, MapPin, Mail, Phone } from "lucide-react";
 import { useTranslation } from "@/lib/i18n";
-import whatsappLogo from "@/assets/Whatsapp.jpg";
-import logo from "@/assets/Logo.png";
+import whatsappLogo from "@/assets/optimized/Whatsapp-64.jpg";
+import logo from "@/assets/optimized/Logo-240w.png";
 
 export function Footer() {
   const { t, language, setLanguage } = useTranslation();

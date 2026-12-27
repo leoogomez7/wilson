@@ -1,6 +1,6 @@
 import { Facebook, Instagram, Mail } from "lucide-react";
 import { useTranslation } from "@/lib/i18n";
-import whatsappLogo from "@/assets/Whatsapp-blanco.jpg";
+import whatsappLogo from "@/assets/optimized/Whatsapp-blanco-64.jpg";
 
 export function FloatingActions() {
   const { t } = useTranslation();
