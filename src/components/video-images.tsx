@@ -5,7 +5,7 @@ type VideoImagesProps = {
   imageClassName?: string;
   autoPlay?: boolean;
   intervalMs?: number;
-  images: string[];
+  images: Array<{ src: string; srcSet?: string }>;
 };
 
 export function VideoImages({
@@ -33,14 +33,18 @@ export function VideoImages({
     return null;
   }
 
+  const image = images[activeIndex];
+
   return (
     <div className={className}>
       <img
-        src={images[activeIndex]}
+        src={image.src}
+        srcSet={image.srcSet}
+        sizes={image.srcSet ? "100vw" : undefined}
         alt={`Video frame ${activeIndex + 1}`}
         className={imageClassName}
         loading="eager"
-        fetchPriority="high"
+        fetchPriority={activeIndex === 0 ? "high" : "low"}
         decoding="async"
       />
     </div>

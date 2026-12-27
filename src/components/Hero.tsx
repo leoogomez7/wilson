@@ -2,6 +2,113 @@ import { useTranslation } from "@/lib/i18n";
 import { VideoImages } from "@/components/video-images";
 import { casaProjects } from "@/components/project-data";
 import { projects, sortProjectsByRequestedOrder } from "@/components/Projects";
+import heroCyG640 from "@/assets/optimized/hero/proyecto-cyg-640.webp";
+import heroCyG960 from "@/assets/optimized/hero/proyecto-cyg-960.webp";
+import heroCyG1280 from "@/assets/optimized/hero/proyecto-cyg-1280.webp";
+import heroCyG1440 from "@/assets/optimized/hero/proyecto-cyg-1440.webp";
+import heroJorval640 from "@/assets/optimized/hero/proyecto-jorval-640.webp";
+import heroJorval960 from "@/assets/optimized/hero/proyecto-jorval-960.webp";
+import heroJorval1280 from "@/assets/optimized/hero/proyecto-jorval-1280.webp";
+import heroJorval1440 from "@/assets/optimized/hero/proyecto-jorval-1440.webp";
+import heroScott640 from "@/assets/optimized/hero/casa-scott-640.webp";
+import heroScott960 from "@/assets/optimized/hero/casa-scott-960.webp";
+import heroScott1280 from "@/assets/optimized/hero/casa-scott-1280.webp";
+import heroScott1440 from "@/assets/optimized/hero/casa-scott-1440.webp";
+import heroCoffee640 from "@/assets/optimized/hero/casa-coffee-640.webp";
+import heroCoffee960 from "@/assets/optimized/hero/casa-coffee-960.webp";
+import heroCoffee1280 from "@/assets/optimized/hero/casa-coffee-1280.webp";
+import heroCoffee1440 from "@/assets/optimized/hero/casa-coffee-1440.webp";
+import heroInti640 from "@/assets/optimized/hero/casa-inti-640.webp";
+import heroInti960 from "@/assets/optimized/hero/casa-inti-960.webp";
+import heroInti1280 from "@/assets/optimized/hero/casa-inti-1280.webp";
+import heroInti1440 from "@/assets/optimized/hero/casa-inti-1440.webp";
+import heroLimonero640 from "@/assets/optimized/hero/casa-del-limonero-640.webp";
+import heroLimonero960 from "@/assets/optimized/hero/casa-del-limonero-960.webp";
+import heroLimonero1280 from "@/assets/optimized/hero/casa-del-limonero-1280.webp";
+import heroLimonero1440 from "@/assets/optimized/hero/casa-del-limonero-1440.webp";
+import heroPupy640 from "@/assets/optimized/hero/casa-pupy-640.webp";
+import heroPupy960 from "@/assets/optimized/hero/casa-pupy-960.webp";
+import heroPupy1280 from "@/assets/optimized/hero/casa-pupy-1280.webp";
+import heroPupy1440 from "@/assets/optimized/hero/casa-pupy-1440.webp";
+import heroNavarro640 from "@/assets/optimized/hero/casa-navarro-640.webp";
+import heroNavarro960 from "@/assets/optimized/hero/casa-navarro-960.webp";
+import heroNavarro1280 from "@/assets/optimized/hero/casa-navarro-1280.webp";
+import heroNavarro1440 from "@/assets/optimized/hero/casa-navarro-1440.webp";
+import heroZ640 from "@/assets/optimized/hero/proyecto-z-640.webp";
+import heroZ960 from "@/assets/optimized/hero/proyecto-z-960.webp";
+import heroZ1280 from "@/assets/optimized/hero/proyecto-z-1280.webp";
+import heroZ1440 from "@/assets/optimized/hero/proyecto-z-1440.webp";
+import heroCarla640 from "@/assets/optimized/hero/proyecto-carla-640.webp";
+import heroCarla960 from "@/assets/optimized/hero/proyecto-carla-960.webp";
+import heroCarla1280 from "@/assets/optimized/hero/proyecto-carla-1280.webp";
+import heroCarla1440 from "@/assets/optimized/hero/proyecto-carla-1440.webp";
+import heroSalem640 from "@/assets/optimized/hero/proyecto-salem-640.webp";
+import heroSalem960 from "@/assets/optimized/hero/proyecto-salem-960.webp";
+import heroSalem1280 from "@/assets/optimized/hero/proyecto-salem-1280.webp";
+import heroSalem1440 from "@/assets/optimized/hero/proyecto-salem-1440.webp";
+import heroVasquez640 from "@/assets/optimized/hero/casa-vasquez-640.webp";
+import heroVasquez960 from "@/assets/optimized/hero/casa-vasquez-960.webp";
+import heroVasquez1280 from "@/assets/optimized/hero/casa-vasquez-1280.webp";
+import heroVasquez1440 from "@/assets/optimized/hero/casa-vasquez-1440.webp";
+import heroAvalos640 from "@/assets/optimized/hero/casa-avalos-640.webp";
+import heroAvalos960 from "@/assets/optimized/hero/casa-avalos-960.webp";
+import heroAvalos1280 from "@/assets/optimized/hero/casa-avalos-1280.webp";
+import heroAvalos1440 from "@/assets/optimized/hero/casa-avalos-1440.webp";
+
+const heroImageSources: Record<string, { src: string; srcSet: string }> = {
+  "proyecto-cyg": {
+    src: heroCyG960,
+    srcSet: `${heroCyG640} 640w, ${heroCyG960} 960w, ${heroCyG1280} 1280w, ${heroCyG1440} 1440w`,
+  },
+  "proyecto-jorval": {
+    src: heroJorval960,
+    srcSet: `${heroJorval640} 640w, ${heroJorval960} 960w, ${heroJorval1280} 1280w, ${heroJorval1440} 1440w`,
+  },
+  "casa-scott": {
+    src: heroScott960,
+    srcSet: `${heroScott640} 640w, ${heroScott960} 960w, ${heroScott1280} 1280w, ${heroScott1440} 1440w`,
+  },
+  "casa-coffee": {
+    src: heroCoffee960,
+    srcSet: `${heroCoffee640} 640w, ${heroCoffee960} 960w, ${heroCoffee1280} 1280w, ${heroCoffee1440} 1440w`,
+  },
+  "casa-inti": {
+    src: heroInti960,
+    srcSet: `${heroInti640} 640w, ${heroInti960} 960w, ${heroInti1280} 1280w, ${heroInti1440} 1440w`,
+  },
+  "casa-del-limonero": {
+    src: heroLimonero960,
+    srcSet: `${heroLimonero640} 640w, ${heroLimonero960} 960w, ${heroLimonero1280} 1280w, ${heroLimonero1440} 1440w`,
+  },
+  "casa-pupy": {
+    src: heroPupy960,
+    srcSet: `${heroPupy640} 640w, ${heroPupy960} 960w, ${heroPupy1280} 1280w, ${heroPupy1440} 1440w`,
+  },
+  "casa-navarro": {
+    src: heroNavarro960,
+    srcSet: `${heroNavarro640} 640w, ${heroNavarro960} 960w, ${heroNavarro1280} 1280w, ${heroNavarro1440} 1440w`,
+  },
+  "proyecto-z": {
+    src: heroZ960,
+    srcSet: `${heroZ640} 640w, ${heroZ960} 960w, ${heroZ1280} 1280w, ${heroZ1440} 1440w`,
+  },
+  "proyecto-carla": {
+    src: heroCarla960,
+    srcSet: `${heroCarla640} 640w, ${heroCarla960} 960w, ${heroCarla1280} 1280w, ${heroCarla1440} 1440w`,
+  },
+  "proyecto-salem": {
+    src: heroSalem960,
+    srcSet: `${heroSalem640} 640w, ${heroSalem960} 960w, ${heroSalem1280} 1280w, ${heroSalem1440} 1440w`,
+  },
+  "casa-vasquez": {
+    src: heroVasquez960,
+    srcSet: `${heroVasquez640} 640w, ${heroVasquez960} 960w, ${heroVasquez1280} 1280w, ${heroVasquez1440} 1440w`,
+  },
+  "casa-avalos": {
+    src: heroAvalos960,
+    srcSet: `${heroAvalos640} 640w, ${heroAvalos960} 960w, ${heroAvalos1280} 1280w, ${heroAvalos1440} 1440w`,
+  },
+};
 
 export function Hero() {
   const { t } = useTranslation();
@@ -35,7 +142,7 @@ export function Hero() {
                     project.id !== "proyecto-motoquero"
                 ),
               ]
-            ).map((project) => project.image),
+            ).map((project) => heroImageSources[project.id ?? ""] ?? { src: project.image }),
           ]}
         />
         <div className="absolute inset-0 .bg-gradient-to-b from-brand-black/40 via-transparent to-brand-black/70" />
