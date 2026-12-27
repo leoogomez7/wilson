@@ -98,6 +98,13 @@ function RootShellContent({ children }: { children: ReactNode }) {
       <head>
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <link
+          rel="preload"
+          href="/fonts/montserrat-latin.woff2"
+          as="font"
+          type="font/woff2"
+          crossOrigin="anonymous"
+        />
         <meta
           name="google-site-verification"
           content="T2IFNsSSGhSAF5JqtR-bhBUrI8t7y2jWNVRedEmgG7w"
