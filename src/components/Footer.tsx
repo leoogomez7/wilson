@@ -1,7 +1,7 @@
 import { Facebook, Instagram, MapPin, Mail, Phone } from "lucide-react";
 import { useTranslation } from "@/lib/i18n";
 import whatsappLogo from "@/assets/optimized/Whatsapp-64.jpg";
-import logo from "@/assets/optimized/Logo-240w.png";
+import logo from "@/assets/optimized/Logo-240w.webp";
 
 export function Footer() {
   const { t, language, setLanguage } = useTranslation();
@@ -12,7 +12,15 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-[minmax(320px,1fr)_240px_240px_200px] gap-8 md:gap-10 mb-8">
           <div>
             <a href="#home" className="inline-block mb-4">
-              <img src={logo} alt={t.footer.logoAlt} className="h-24 md:h-28 w-auto object-contain" />
+              <img
+                src={logo}
+                width={240}
+                height={248}
+                alt={t.footer.logoAlt}
+                loading="lazy"
+                decoding="async"
+                className="h-24 md:h-28 w-auto object-contain"
+              />
             </a>
             <p className="text-base md:text-xl text-brand-gray leading-relaxed max-w-sm md:max-w-lg">
               {t.footer.description}

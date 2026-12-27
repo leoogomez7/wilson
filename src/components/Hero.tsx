@@ -3,7 +3,7 @@ import { VideoImages } from "@/components/video-images";
 import { casaProjects } from "@/components/project-data";
 import { projects, sortProjectsByRequestedOrder } from "@/components/Projects";
 import heroCyG640 from "@/assets/optimized/hero/proyecto-cyg-640.webp";
-import heroCyG960 from "@/assets/optimized/hero/proyecto-cyg-960.webp";
+import heroCyG960 from "@/assets/optimized/hero/proyecto-cyg-960-q80.webp";
 import heroCyG1280 from "@/assets/optimized/hero/proyecto-cyg-1280.webp";
 import heroCyG1440 from "@/assets/optimized/hero/proyecto-cyg-1440.webp";
 import heroJorval640 from "@/assets/optimized/hero/proyecto-jorval-640.webp";
@@ -122,6 +122,7 @@ export function Hero() {
         <VideoImages
           className="absolute inset-0 h-full w-full overflow-hidden"
           imageClassName="h-full w-full object-cover opacity-60 animate-slow-zoom"
+          pauseOnSmallScreens
           intervalMs={1700}
           images={[
             ...sortProjectsByRequestedOrder(

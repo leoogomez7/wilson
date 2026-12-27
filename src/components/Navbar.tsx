@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { useTranslation, type Locale } from "@/lib/i18n";
-import logo from "@/assets/optimized/Logo-240w.png";
+import logo128 from "@/assets/optimized/Logo-128w.webp";
+import logo240 from "@/assets/optimized/Logo-240w.webp";
 
 type NavLabelKey =
   | "home"
@@ -34,7 +35,15 @@ export function Navbar({ onSelectSection }: { onSelectSection?: (section: NavLab
     <nav className="fixed top-0 left-0 right-0 z-50 transition-all duration-500 bg-white/85 backdrop-blur-md py-4 text-brand-black">
       <div className="px-6 md:px-12 flex items-center justify-between">
         <a href="#home" onClick={() => setOpen(false)} className="block flex-none ml-4 md:ml-10 pr-8 md:pr-12">
-          <img src={logo} alt={t.nav.logoAlt} className="h-10 w-auto object-contain" />
+          <img
+            src={logo128}
+            srcSet={`${logo128} 128w, ${logo240} 240w`}
+            sizes="40px"
+            width={128}
+            height={132}
+            alt={t.nav.logoAlt}
+            className="h-10 w-auto object-contain"
+          />
         </a>
         <div className="hidden md:flex min-w-0 flex-wrap items-center justify-end gap-4 text-[10px] uppercase tracking-[0.3em] font-medium">
           {navLinks.map((item) => (

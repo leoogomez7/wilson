@@ -2,7 +2,7 @@ import w from "@/assets/Estudio/Wilson.jpeg";
 import j from "@/assets/Estudio/Josue.jpeg";
 import k from "@/assets/Estudio/Keyla.jpeg";
 import grupal640 from "@/assets/optimized/team/grupal-640.webp";
-import grupal1200 from "@/assets/optimized/team/grupal-1200.webp";
+import grupal1200 from "@/assets/optimized/team/grupal-1200-q80.webp";
 import grupal1537 from "@/assets/optimized/team/grupal-1537.webp";
 import { lazy, Suspense, useEffect, useState } from "react";
 import { useTranslation } from "@/lib/i18n";
