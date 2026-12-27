@@ -98,6 +98,7 @@ function RootShellContent({ children }: { children: ReactNode }) {
       <head>
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <link rel="stylesheet" href={appCss} />
         <link
           rel="preload"
           href="/fonts/montserrat-latin.woff2"
@@ -119,7 +120,6 @@ function RootShellContent({ children }: { children: ReactNode }) {
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://wilsonarquitectura.com.ar/" />
         <meta name="twitter:card" content={t.meta.twitterCard} />
-        <link rel="stylesheet" href={appCss} />
         <link rel="icon" href={logoPestana} />
         <HeadContent />
       </head>
